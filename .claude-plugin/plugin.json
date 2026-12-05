@@ -1,7 +1,7 @@
 {
   "name": "android-google-play-publishing",
   "description": "Inspect an Android app's signed release and get every Google Play Console section (app access, ads, content rating, Data safety, store listing, release and rollout) as evidence-based, paste-ready answers in one reply.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": { "name": "hamzaig", "url": "https://github.com/hamzaig" },
   "homepage": "https://github.com/hamzaig/android-google-play-publishing-skill",
   "repository": "https://github.com/hamzaig/android-google-play-publishing-skill",
