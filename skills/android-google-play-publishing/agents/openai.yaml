@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android Publishing on Google Play"
+  short_description: "Get every Play Console section for this app in one answer"
+  default_prompt: "Use $android-google-play-publishing to give me this app’s complete Play Console worksheet in one reply, from Create app through rollout. If I name or paste a section, give me every field, follow-up and final action for that section together."

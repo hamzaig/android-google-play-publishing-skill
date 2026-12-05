@@ -1,0 +1,17 @@
+{
+  "name": "android-google-play-publishing-skill",
+  "owner": { "name": "hamzaig", "url": "https://github.com/hamzaig" },
+  "metadata": {
+    "description": "Google Play publishing skill for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "android-google-play-publishing",
+      "source": "./",
+      "description": "Every Google Play Console section for your Android app, answered from the signed release, in one reply.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "license": "MIT"
+    }
+  ]
+}
